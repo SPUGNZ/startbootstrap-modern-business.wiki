@@ -13,7 +13,7 @@ SPUG Companies, Divisions, Departments, Brands, and other entities:
 * SPUG Project Management
 * SPUG Solutions
 * SPUG Vision
-* SPUG High Performance Tram
+* SPUG HPT
 * SPUG Services
 * SPUG Media
 * SPUG Web
